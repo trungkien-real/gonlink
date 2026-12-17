@@ -1,6 +1,6 @@
 # GọnLink – Website rút gọn link (PHP)
 
-Website rút gọn link mô phỏng các chức năng chính của by.com.vn: rút gọn không cần đăng ký, tài khoản thành viên, thống kê chi tiết, QR Code, Bio Page, Deep Link, REST API, trang quản trị.
+Website rút gọn link: rút gọn không cần đăng ký, tài khoản thành viên, thống kê chi tiết, QR Code, Bio Page, Deep Link, REST API, trang quản trị.
 
 ## Chạy thử nhanh (không cần cài CSDL)
 
