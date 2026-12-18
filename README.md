@@ -62,27 +62,7 @@ GọnLink là ứng dụng web rút gọn đường link, viết bằng **PHP th
 - Vô hiệu hóa hoặc xóa link; xử lý báo cáo vi phạm; **chặn tên miền** (áp dụng cả với link đã tạo trước đó); đọc tin nhắn liên hệ.
 
 ### Trang khác
-Bảng giá, trung tâm hỏi đáp, liên hệ, báo cáo link vi phạm, điều khoản sử dụng, chính sách bảo mật, miễn trừ trách nhiệm. Giao diện responsive cho điện thoại.
-
-## Cách một lượt chuyển hướng được xử lý
-
-```mermaid
-flowchart TD
-    A["Mở /abc123"] --> B{"Link tồn tại?"}
-    B -- "Không" --> X1["404: link không tồn tại"]
-    B -- "Có" --> C{"Đang bật, chưa hết hạn, còn lượt?"}
-    C -- "Không" --> X2["404 / 410: trang thông báo"]
-    C -- "Có" --> D{"Tên miền đích bị chặn?"}
-    D -- "Có" --> X3["451: link bị chặn"]
-    D -- "Không" --> E{"Có mật khẩu?"}
-    E -- "Có, chưa mở khóa" --> F["Form nhập mật khẩu"]
-    E -- "Không hoặc đã mở" --> G["Chọn đích: iOS, Android hoặc mặc định"]
-    G --> H{"Là bot?"}
-    H -- "Không" --> I["Tăng bộ đếm, ghi lượt nhấp"]
-    H -- "Có" --> J["Bỏ qua thống kê"]
-    I --> K["Chuyển hướng 302"]
-    J --> K
-```
+- Bảng giá, trung tâm hỏi đáp, liên hệ, báo cáo link vi phạm, điều khoản sử dụng, chính sách bảo mật, miễn trừ trách nhiệm. Giao diện responsive cho điện thoại.
 
 ## Công nghệ
 
