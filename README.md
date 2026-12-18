@@ -19,7 +19,7 @@ GọnLink là ứng dụng web rút gọn đường link, viết bằng **PHP th
 
 **Bio Page** (trên điện thoại) – một trang gom nhiều liên kết, mỗi nút đều có thống kê.
 
-Chức năng
+##Chức năng
 
 Rút gọn link
 - Rút gọn ngay trên trang chủ bằng AJAX, **không cần đăng ký**; link kết quả được tự sao chép.
