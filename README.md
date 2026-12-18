@@ -1,10 +1,4 @@
 # GọnLink – Website rút gọn link
-
-![PHP](https://img.shields.io/badge/PHP-8.1%2B-777BB4?logo=php&logoColor=white)
-![SQLite | MySQL](https://img.shields.io/badge/CSDL-SQLite%20%7C%20MySQL-336791)
-![JavaScript](https://img.shields.io/badge/JavaScript-thu%E1%BA%A7n-F7DF1E?logo=javascript&logoColor=black)
-![Không framework](https://img.shields.io/badge/framework-kh%C3%B4ng%20d%C3%B9ng-lightgrey)
-
 GọnLink là ứng dụng web rút gọn đường link, viết bằng **PHP thuần** (không framework, không cần Composer) và **JavaScript thuần**. Người dùng dán một link dài, nhận về link ngắn, rồi theo dõi số lượt nhấp, thiết bị, quốc gia và nguồn truy cập. Ngoài rút gọn link còn có tạo QR Code, trang Bio Page, Deep Link theo iOS/Android, REST API và trang quản trị.
 
 Đây là dự án cá nhân dùng để học và thực hành xây dựng một sản phẩm web hoàn chỉnh: thiết kế CSDL, xác thực, phân quyền, chống lạm dụng, thống kê và API. Chức năng lấy cảm hứng từ các dịch vụ rút gọn link phổ biến như by.com.vn; mã nguồn và giao diện được viết riêng, dự án không liên kết với trang đó.
