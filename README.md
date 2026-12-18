@@ -19,46 +19,46 @@ GọnLink là ứng dụng web rút gọn đường link, viết bằng **PHP th
 
 **Bio Page** (trên điện thoại) – một trang gom nhiều liên kết, mỗi nút đều có thống kê.
 
-## Chức năng
+Chức năng
 
-### Rút gọn link
+Rút gọn link
 - Rút gọn ngay trên trang chủ bằng AJAX, **không cần đăng ký**; link kết quả được tự sao chép.
 - Tự thêm `https://` nếu thiếu, hỗ trợ đường dẫn có tiếng Việt, tối đa 2048 ký tự.
 - Lưu lịch sử các link vừa rút gọn trên thiết bị (localStorage).
 - **Xem trước** đích đến mà không bị chuyển hướng: thêm dấu `+` cuối link (`/abc123+`).
 - Chặn `javascript:`/`data:`, địa chỉ nội bộ, `localhost`, link chứa thông tin đăng nhập, tên miền trong danh sách chặn và link trỏ về chính website.
 
-### Tài khoản thành viên
+Tài khoản thành viên
 - Đăng ký, đăng nhập, đổi mật khẩu, xóa tài khoản, tạo lại khóa API.
 - **Tên link tùy chỉnh** (3–40 ký tự `a-z 0-9 - _`), có danh sách từ khóa dành riêng.
 - **Mật khẩu bảo vệ** link, **ngày hết hạn**, **giới hạn số lượt nhấp**, tạm dừng/bật lại.
 - Quản lý link: tìm kiếm, phân trang, sửa, xóa, **xuất CSV** (tương thích Excel tiếng Việt).
 
-### Thống kê
+Thống kê
 - Tổng lượt nhấp, người truy cập duy nhất, lượt nhấp hôm nay.
 - Biểu đồ cột theo ngày (SVG tự vẽ, không dùng thư viện biểu đồ).
 - Phân tích theo quốc gia, loại thiết bị, hệ điều hành, trình duyệt (nhận diện cả Zalo, Facebook, TikTok, Cốc Cốc) và nguồn giới thiệu.
 - Loại trừ lượt truy cập của bot và trình thu thập; địa chỉ IP chỉ lưu dạng mã băm một chiều.
 
-### QR Code
+QR Code
 - Sinh QR ngay trên trình duyệt: chọn màu, kích thước, viền, mức sửa lỗi; tải **PNG hoặc SVG**.
 - **QR động**: QR chứa link rút gọn nên đếm được lượt quét và đổi được đích đến mà không phải in lại.
 
-### Bio Page
+Bio Page
 - Trang công khai `/@ten-ban` gom tối đa 20 liên kết, tùy chỉnh tiêu đề, giới thiệu, màu nền.
 - Mỗi nút tự được rút gọn, nên xem được số lượt nhấp từng nút trong mục “Link của tôi”.
 
-### Deep Link
+Deep Link
 - Một link, nhiều đích: người dùng iOS được đưa tới App Store, Android tới Google Play, thiết bị khác tới link chính.
 
-### REST API
+REST API
 - Tạo, xem, sửa, xóa link và lấy thống kê bằng khóa API riêng của tài khoản (xem [mục API](#rest-api-1)).
 
-### Quản trị
+Quản trị
 - Tổng quan hệ thống; khóa/mở khóa, cấp/gỡ quyền, xóa người dùng.
 - Vô hiệu hóa hoặc xóa link; xử lý báo cáo vi phạm; **chặn tên miền** (áp dụng cả với link đã tạo trước đó); đọc tin nhắn liên hệ.
 
-### Trang khác
+Trang khác
 Bảng giá, trung tâm hỏi đáp, liên hệ, báo cáo link vi phạm, điều khoản sử dụng, chính sách bảo mật, miễn trừ trách nhiệm. Giao diện responsive cho điện thoại.
 
 ## Cách một lượt chuyển hướng được xử lý
