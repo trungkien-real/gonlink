@@ -2,7 +2,7 @@
 
 GọnLink là ứng dụng web rút gọn đường link, viết bằng **PHP thuần** (không framework, không cần Composer) và **JavaScript thuần**. Người dùng dán một link dài, nhận về link ngắn, rồi theo dõi số lượt nhấp, thiết bị, quốc gia và nguồn truy cập. Ngoài rút gọn link còn có tạo QR Code, trang Bio Page, Deep Link theo iOS/Android, REST API và trang quản trị.
 
-Đây là dự án cá nhân dùng để học và thực hành xây dựng một sản phẩm web hoàn chỉnh: thiết kế CSDL, xác thực, phân quyền, chống lạm dụng, thống kê và API. Chức năng lấy cảm hứng từ các dịch vụ rút gọn link phổ biến như by.com.vn; mã nguồn và giao diện được viết riêng, dự án không liên kết với trang đó.
+Đây là dự án cá nhân dùng để học và thực hành xây dựng một sản phẩm web hoàn chỉnh: thiết kế CSDL, xác thực, phân quyền, chống lạm dụng, thống kê và API.
 
 ## Giao diện
 
