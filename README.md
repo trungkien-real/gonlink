@@ -1,10 +1,5 @@
 # GọnLink – Website rút gọn link
 
-![PHP](https://img.shields.io/badge/PHP-8.1%2B-777BB4?logo=php&logoColor=white)
-![SQLite | MySQL](https://img.shields.io/badge/CSDL-SQLite%20%7C%20MySQL-336791)
-![JavaScript](https://img.shields.io/badge/JavaScript-thu%E1%BA%A7n-F7DF1E?logo=javascript&logoColor=black)
-![Không framework](https://img.shields.io/badge/framework-kh%C3%B4ng%20d%C3%B9ng-lightgrey)
-
 GọnLink là ứng dụng web rút gọn đường link, viết bằng **PHP thuần** (không framework, không cần Composer) và **JavaScript thuần**. Người dùng dán một link dài, nhận về link ngắn, rồi theo dõi số lượt nhấp, thiết bị, quốc gia và nguồn truy cập. Ngoài rút gọn link còn có tạo QR Code, trang Bio Page, Deep Link theo iOS/Android, REST API và trang quản trị.
 
 Đây là dự án cá nhân dùng để học và thực hành xây dựng một sản phẩm web hoàn chỉnh: thiết kế CSDL, xác thực, phân quyền, chống lạm dụng, thống kê và API. Chức năng lấy cảm hứng từ các dịch vụ rút gọn link phổ biến như by.com.vn; mã nguồn và giao diện được viết riêng, dự án không liên kết với trang đó.
@@ -13,31 +8,19 @@ GọnLink là ứng dụng web rút gọn đường link, viết bằng **PHP th
 
 **Trang chủ** – rút gọn không cần đăng ký, link tự được sao chép, có nút QR và xem trước.
 
-![Trang chủ](docs/screenshots/01-trang-chu.png)
-
 **Quản lý link** – tìm kiếm, sao chép, QR, thống kê, sửa, tạm dừng, xóa, xuất CSV.
-
-![Quản lý link](docs/screenshots/02-quan-ly-link.png)
 
 **Thống kê chi tiết** từng link theo 7/30/90 ngày.
 
-![Thống kê](docs/screenshots/03-thong-ke.png)
-
 **Tùy chọn nâng cao** – tên tùy chỉnh, mật khẩu, ngày hết hạn, giới hạn lượt nhấp, Deep Link.
-
-![Tạo link nâng cao](docs/screenshots/04-tao-link-nang-cao.png)
 
 **QR Code** – tùy chỉnh màu sắc, tải PNG/SVG, tạo QR động có thống kê.
 
-![QR Code](docs/screenshots/05-qr-code.png)
-
 **Trang quản trị** – người dùng, link, báo cáo vi phạm, tên miền bị chặn.
-
-![Quản trị](docs/screenshots/07-quan-tri.png)
 
 **Bio Page** (trên điện thoại) – một trang gom nhiều liên kết, mỗi nút đều có thống kê.
 
-<img src="docs/screenshots/06-bio-page-mobile.png" alt="Bio Page" width="280">
+
 
 ## Chức năng
 
